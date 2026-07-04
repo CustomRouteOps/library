@@ -32,3 +32,5 @@ All components use:
         - ## Source
        
         - Components sourced from [21st.dev](https://21st.dev) - a community-driven component library.
+        - - Components in `magicui/` sourced from [Magic UI](https://magicui.design) - 71 animated/interactive components.
+          - - Components in `kokonutui/` sourced from [Kokonut UI](https://kokonutui.com) - 46 open-source (MIT) components across buttons, cards, navigation, inputs, AI, texts, and backgrounds.
