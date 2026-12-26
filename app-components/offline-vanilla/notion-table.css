@@ -1,0 +1,21 @@
+/* notion-table.css — styles for notion-table.js and pills. Light and dark. */
+:root{--nt-ink:#37352f;--nt-muted:#787774;--nt-faint:#9b9a97;--nt-line:#e9e9e7;--nt-hover:#f1f1ef;
+--green:#2f7d4f;--greenBg:#dbeddb;--yellow:#8a6a0a;--yellowBg:#fbf3db;--orange:#b25a12;--orangeBg:#fbecdd;--red:#c4372f;--redBg:#ffe2dd;--blue:#1f6ab5;--blueBg:#d3e5ef;--purple:#6940a5;--purpleBg:#e8deee;--grayBg:#e3e2e0}
+@media (prefers-color-scheme:dark){:root{--nt-ink:#e6e6e4;--nt-muted:#a3a29e;--nt-faint:#7d7c78;--nt-line:#2f2f2f;--nt-hover:#2a2a2a;
+--green:#6cc08b;--greenBg:#243d30;--yellow:#e3c25a;--yellowBg:#3f3520;--orange:#f0a35e;--orangeBg:#45301e;--red:#f2857c;--redBg:#4a2523;--blue:#7fb6e8;--blueBg:#1f3445;--purple:#bf9ce8;--purpleBg:#352a45;--grayBg:#373737}}
+.nt-search{border:1px solid var(--nt-line);border-radius:6px;padding:5px 10px;min-width:200px;margin-bottom:8px;background:transparent;color:inherit}
+.nt-scroll{overflow-x:auto}
+.nt{width:100%;border-collapse:collapse;font-size:14px}
+.nt th{font-weight:500;color:var(--nt-muted);text-align:left;font-size:13px;padding:6px 8px;border-top:1px solid var(--nt-line);border-bottom:1px solid var(--nt-line);white-space:nowrap;cursor:pointer;user-select:none}
+.nt th:hover,.nt tr.row:hover td{background:var(--nt-hover)}
+.nt th .auto{font-size:10px;color:var(--nt-faint);margin-left:4px}
+.nt td{padding:6px 8px;border-bottom:1px solid var(--nt-line);white-space:nowrap}
+.nt tr.row{cursor:pointer}
+.nt .num{text-align:right;font-variant-numeric:tabular-nums}
+.nt td.title{font-weight:600}.nt td.calc{color:var(--nt-muted)}
+.nt .empty td{color:var(--nt-faint);text-align:center;padding:24px}
+.nt-add{all:unset;cursor:pointer;color:var(--nt-faint);padding:6px 8px;display:block}
+.nt-add:hover{color:var(--nt-ink);background:var(--nt-hover)}
+.pill{display:inline-block;padding:0 7px;border-radius:4px;font-size:12.5px;line-height:20px;white-space:nowrap}
+.p-green{background:var(--greenBg);color:var(--green)}.p-yellow{background:var(--yellowBg);color:var(--yellow)}.p-orange{background:var(--orangeBg);color:var(--orange)}
+.p-red{background:var(--redBg);color:var(--red)}.p-blue{background:var(--blueBg);color:var(--blue)}.p-purple{background:var(--purpleBg);color:var(--purple)}.p-gray{background:var(--grayBg);color:var(--nt-muted)}
